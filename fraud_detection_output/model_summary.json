@@ -1,0 +1,58 @@
+{
+  "best_model": "Logistic Regression",
+  "generated_at": "2026-07-29T22:16:37.953554",
+  "n_samples": 50000,
+  "fraud_rate": 0.018,
+  "feature_cols": [
+    "amount_log",
+    "hour_of_day",
+    "day_of_week",
+    "distance_from_home",
+    "transaction_frequency",
+    "merchant_risk_score",
+    "account_age_days",
+    "card_present",
+    "country_mismatch",
+    "is_night",
+    "is_weekend",
+    "risk_x_distance",
+    "frequency_per_age"
+  ],
+  "scores": {
+    "Logistic Regression": {
+      "roc_auc": 1.0,
+      "f1": 0.9499,
+      "precision": 0.9045,
+      "recall": 1.0,
+      "avg_precision": 0.9986
+    },
+    "Random Forest": {
+      "roc_auc": 0.9999,
+      "f1": 0.9508,
+      "precision": 0.9355,
+      "recall": 0.9667,
+      "avg_precision": 0.9955
+    },
+    "Gradient Boosting": {
+      "roc_auc": 0.9999,
+      "f1": 0.9534,
+      "precision": 0.9405,
+      "recall": 0.9667,
+      "avg_precision": 0.996
+    },
+    "XGBoost": {
+      "roc_auc": 0.9999,
+      "f1": 0.9591,
+      "precision": 0.9412,
+      "recall": 0.9778,
+      "avg_precision": 0.9963
+    },
+    "LightGBM": {
+      "roc_auc": 0.9999,
+      "f1": 0.967,
+      "precision": 0.9565,
+      "recall": 0.9778,
+      "avg_precision": 0.9968
+    }
+  }
+}
